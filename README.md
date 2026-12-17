@@ -1,6 +1,5 @@
 # Fess Script Example Plugin
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.codelibs.fess/fess-script-example/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.codelibs.fess/fess-script-example)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 A simple example plugin demonstrating how to create custom script engines for [Fess](https://fess.codelibs.org/), the open-source enterprise search server.
@@ -42,13 +41,9 @@ The plugin extends Fess's `AbstractScriptEngine` class and implements:
 - Fess 15.7.0 or later
 - Java 21 or later
 
-### Download
-
-You can download the plugin JAR from [Maven Central](https://repo1.maven.org/maven2/org/codelibs/fess/fess-script-example/).
-
 ### Plugin Installation
 
-1. Download the latest `fess-script-example-{version}.jar` from the releases
+1. Build `fess-script-example-{version}.jar` (see [Building from Source](#building-from-source))
 2. Copy the JAR file to your Fess plugin directory (`$FESS_HOME/app/WEB-INF/plugin/`)
 3. Restart Fess server
 4. The "example" script engine will be available for use
