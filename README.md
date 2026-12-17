@@ -150,7 +150,7 @@ We welcome contributions! Please feel free to submit issues, feature requests, o
 ### Development Guidelines
 
 - Follow the existing code style and formatting
-- Add comprehensive tests for new functionality
+- Add tests for new functionality
 - Update documentation as needed
 - Ensure all tests pass before submitting PRs
 
