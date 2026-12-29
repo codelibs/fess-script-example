@@ -140,7 +140,6 @@ This project serves as a template for creating custom script engines. To create 
 - **Fess Framework**: Core search server functionality (provided scope)
 - **LastaFlute**: Web application framework with DI container
 - **DBFlute**: Database access framework
-- **OpenSearch**: Search engine integration (provided scope)
 - **UTFlute**: Testing framework for LastaFlute applications
 
 ## Contributing
